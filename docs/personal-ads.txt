@@ -67,7 +67,7 @@ vod.300hu.com
 tqt.weibo.cn
 
 #微信小程序
-extshort.weixin.qq.com
+#extshort.weixin.qq.com
 open.work.weixin.qq.com
 mmec.wxqcloud.qq.com.cn
 wximg.wxs.qq.com
