@@ -78,4 +78,4 @@ log.banjixiaoguanjia.com
 wst.wxapp.tc.qq.com
 img.bnmcdsca.top
 bxe-obs.banxiaoer.com
-bxr.banxiaoer.com
+#bxr.banxiaoer.com
